@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrizes Energéticas: Brasil e Mundo</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Google Fontes: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Aplicando a fonte arredondada em todo o projeto */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8f9fa;
+            color: #2b2d42;
+        }
+
+        /* Hero Section Personalizado com Degradê */
+        .hero-header {
+            background: linear-gradient(135deg, #198754 0%, #11653e 100%);
+        }
+
+        /* Estilização suave para Cards */
+        .card {
+            border-radius: 1rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
+        }
+
+        .card-header {
+            border-top-left-radius: 1rem !important;
+            border-top-right-radius: 1rem !important;
+        }
+
+        /* Ajuste de links e figuras */
+        figcaption {
+            font-weight: 600;
+        }
+
+        /* --- PADRONIZAÇÃO DAS IMAGENS DAS FONTES DE ENERGIA --- */
+        .img-fonte-tipo {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .img-fonte-tipo:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. MENU DE NAVEGAÇÃO -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="bi bi-pie-chart-fill me-2"></i>Matrizes de Energia</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#conceitos">Conceitos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#renovaveis-nao-renovaveis">Renováveis vs Não Renováveis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comparativo">Brasil x Mundo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fontes">Fontes</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. CABEÇALHO / HERO SECTION -->
+    <header class="hero-header text-white py-5 text-center shadow-sm">
+        <div class="container my-4">
+            <h1 class="display-4 fw-bold">Matrizes Energéticas e Elétricas</h1>
+            <p class="lead opacity-75">Entenda os conceitos, as fontes de energia e o panorama do Brasil no cenário global.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- 3. SEÇÃO: MATRIZ ENERGÉTICA VS MATRIZ ELÉTRICA -->
+        <section id="conceitos" class="mb-5">
+            <h2 class="text-success border-bottom pb-2 fw-bold"><i class="bi bi-book me-2"></i>1. Conceitos Fundamentais</h2>
+            
+            <div class="row g-4 mt-1">
+                <!-- Card Matriz Energética -->
+                <div class="col-12">
+                    <div class="card border-0 shadow-sm border-start border-4 border-primary">
+                        <div class="card-body p-4">
+                            <h3 class="card-title text-primary fw-bold mb-3"><i class="bi bi-pie-chart-fill me-2"></i>Matriz Energética</h3>
+                            
+                            <p class="card-text fs-5 text-muted">
+                                <em>Matriz energética é o conjunto de todas as fontes de energia usadas em um país ou região para suprir necessidades como transporte, indústria, aquecimento e geração de eletricidade.</em>
+                            </p>
+
+                            <p>O mundo possui uma matriz energética composta, principalmente, por fontes não renováveis, como o carvão, petróleo e gás natural. Fontes renováveis como solar, eólica e geotérmica, por exemplo, juntas correspondem a apenas 3,3% da matriz energética mundial. Somando à participação da energia hidráulica e dos biocombustíveis e resíduos, as renováveis totalizam 14,5%.</p>
+                            
+                            <p>A matriz energética do Brasil é muito diferente da mundial. No país, são mais usadas fontes renováveis do que no resto do mundo. Somando lenha e carvão vegetal, hidráulica, derivados de cana, eólica, solar e outras renováveis, as renováveis totalizam 49,5%, ou seja, representam quase metade da matriz energética brasileira.</p>
+
+                            <!-- Imagens Lado a Lado -->
+                            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-4 text-center mt-4">
+                                <figure class="m-0 bg-light p-3 rounded shadow-sm w-100" style="max-width: 400px;">
+                                    <img src="./img/mundial.png" alt="Matriz Energética Mundial" class="img-fluid rounded">
+                                    <figcaption class="figure-caption mt-2 text-dark">Matriz Energética Mundial</figcaption>
+                                </figure>
+
+                                <figure class="m-0 bg-light p-3 rounded shadow-sm w-100" style="max-width: 400px;">
+                                    <img src="./img/brasil.png" alt="Matriz Energética do Brasil" class="img-fluid rounded">
+                                    <figcaption class="figure-caption mt-2 text-dark">Matriz Energética do Brasil</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Matriz Elétrica -->
+                <div class="col-12">
+                    <div class="card border-0 shadow-sm border-start border-4 border-warning">
+                        <div class="card-body p-4">
+                            <h3 class="card-title text-warning text-dark fw-bold mb-3"><i class="bi bi-lightning-charge-fill me-2"></i>Matriz Elétrica</h3>
+                            
+                            <p class="card-text fs-5 text-muted">
+                                <em>A matriz elétrica é formada pelo conjunto de fontes disponíveis apenas para a geração de energia elétrica em um país, estado ou no mundo.</em>
+                            </p>
+                            
+                            <p>A geração de energia elétrica no mundo é baseada, principalmente, em combustíveis fósseis como carvão e gás natural, em termelétricas.</p>
+
+                            <!-- Imagens Lado a Lado -->
+                            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-4 text-center my-4">
+                                <figure class="m-0 bg-light p-3 rounded shadow-sm w-100" style="max-width: 400px;">
+                                    <img src="./img/mundial2.png" alt="Matriz Elétrica Mundial" class="img-fluid rounded">
+                                    <figcaption class="figure-caption mt-2 text-dark">Matriz Elétrica Mundial</figcaption>
+                                </figure>
+
+                                <figure class="m-0 bg-light p-3 rounded shadow-sm w-100" style="max-width: 400px;">
+                                    <img src="./img/brasil2.png" alt="Matriz Elétrica do Brasil" class="img-fluid rounded">
+                                    <figcaption class="figure-caption mt-2 text-dark">Matriz Elétrica do Brasil</figcaption>
+                                </figure>
+                            </div>
+
+                            <p class="mb-0">A matriz elétrica brasileira é ainda mais renovável do que a energética, isso porque grande parte da energia elétrica gerada no Brasil vem de usinas hidrelétricas. A eólica e a solar também vêm crescendo bastante, contribuindo para que a matriz elétrica brasileira continue sendo, em sua maior parte, renovável.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SEÇÃO: RENOVÁVEIS VS NÃO RENOVÁVEIS -->
+        <section id="renovaveis-nao-renovaveis" class="mb-5">
+            <h2 class="text-success border-bottom pb-2 fw-bold"><i class="bi bi-arrow-repeat me-2"></i>2. Fontes de Energia: Renováveis vs. Não Renováveis</h2>
+            
+            <div class="row g-4 mt-1">
+                
+                <!-- BLOCO ENERGIAS RENOVÁVEIS -->
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-header bg-success text-white fw-bold py-3 fs-5">
+                            <i class="bi bi-tree me-2"></i>Energias Renováveis
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <p class="text-muted fs-6"><em>As energias renováveis são fontes de energia que se regeneram naturalmente com o tempo e não se esgotam.</em></p>
+                            
+                            <h5 class="card-title fw-bold text-success mt-2 mb-3">Tipos Principais</h5>
+                            
+                            <div class="d-flex flex-column gap-4 mb-4">
+                                <!-- Solar -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Solar:</strong>
+                                    <p class="small text-muted mb-2">A energia solar é uma forma de geração de energia que aproveita a radiação solar para produzir eletricidade. É uma fonte de energia limpa e renovável, capturando a luz solar por meio de painéis fotovoltaicos ou sistemas de concentração solar.</p>
+                                    <img src="./img/solar.webp" alt="Energia Solar" class="img-fonte-tipo border shadow-sm">
+                                </div>
+
+                                <!-- Eólica -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Eólica:</strong>
+                                    <p class="small text-muted mb-2">A energia eólica é a transformação da força das massas de ar em movimento (ventos) em energia elétrica por meio de turbinas eólicas (aerogeradores). As hélices giram conforme a força dos ventos e geram energia elétrica.</p>
+                                    <img src="./img/eolica.jpg" alt="Energia Eólica" class="img-fonte-tipo border shadow-sm">
+                                </div>
+
+                                <!-- Hidrelétrica -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Hidrelétrica:</strong>
+                                    <p class="small text-muted mb-2">Utiliza a água dos rios como fonte de energia renovável para gerar eletricidade. A energia potencial da água em movimento é captada por turbinas e geradores que transformam a energia mecânica em elétrica.</p>
+                                    <img src="./img/hidreletrica.webp" alt="Energia Hidrelétrica" class="img-fonte-tipo border shadow-sm">
+                                </div>
+
+                                <!-- Biomassa -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Biomassa:</strong>
+                                    <p class="small text-muted mb-2">É a matéria orgânica como fonte renovável utilizada para a produção de calor e eletricidade por meio da queima direta de materiais orgânicos ou decomposição, além da produção de biocombustíveis como o etanol.</p>
+                                    <img src="./img/biomassa.webp" alt="Energia de Biomassa" class="img-fonte-tipo border shadow-sm">
+                                </div>
+                            </div>
+
+                            <div class="row mt-auto pt-3 border-top">
+                                <div class="col-md-6 mb-2">
+                                    <h6 class="text-success fw-bold"><i class="bi bi-plus-circle me-1"></i>Vantagens</h6>
+                                    <ul class="small ps-3 text-muted mb-0">
+                                        <li>Baixa emissão de poluentes</li>
+                                        <li>Inesgotáveis a longo prazo</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6 mb-2">
+                                    <h6 class="text-danger fw-bold"><i class="bi bi-dash-circle me-1"></i>Desvantagens</h6>
+                                    <ul class="small ps-3 text-muted mb-0">
+                                        <li>Custo inicial elevado</li>
+                                        <li>Dependência do clima</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BLOCO ENERGIAS NÃO RENOVÁVEIS -->
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-header bg-danger text-white fw-bold py-3 fs-5">
+                            <i class="bi bi-fuel-pump me-2"></i>Energias Não Renováveis
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <p class="text-muted fs-6"><em>As fontes que pertencem a este grupo são finitas. Sua reposição na natureza leva milhões de anos sob condições extremas de pressão e temperatura.</em></p>
+                            
+                            <h5 class="card-title fw-bold text-danger mt-2 mb-3">Tipos Principais</h5>
+                            
+                            <div class="d-flex flex-column gap-4 mb-4">
+                                <!-- Petróleo -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Petróleo:</strong>
+                                    <p class="small text-muted mb-2">Um hidrocarboneto que se forma a partir de compostos orgânicos no subsolo da terra. É considerado atualmente a principal fonte de energia mundial, muito utilizado como combustível para veículos de transporte.</p>
+                                    <img src="./img/petroleo.webp" alt="Petróleo" class="img-fonte-tipo border shadow-sm">
+                                </div>
+
+                                <!-- Carvão Mineral -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Carvão Mineral:</strong>
+                                    <p class="small text-muted mb-2">Formado pela decomposição de plantas em ambientes alagados e sob alta pressão ao longo de milhões de anos. É usado na geração de eletricidade e siderurgia, sendo altamente poluente.</p>
+                                    <img src="./img/carvao.jpg" alt="Carvão Mineral" class="img-fonte-tipo border shadow-sm">
+                                </div>
+
+                                <!-- Gás Natural -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Gás Natural:</strong>
+                                    <p class="small text-muted mb-2">Composto principalmente de metano, é o combustível fóssil mais limpo em termos de emissões de CO₂. Utilizado para gerar eletricidade, aquecimento residencial e processos industriais.</p>
+                                    <img src="./img/gas.jpg" alt="Gás Natural" class="img-fonte-tipo border shadow-sm">
+                                </div>
+
+                                <!-- Nuclear -->
+                                <div>
+                                    <strong class="d-block mb-1 text-dark">Nuclear:</strong>
+                                    <p class="small text-muted mb-2">Utiliza elementos radioativos como urânio e plutônio para gerar energia via fissão nuclear. Não emite CO₂ durante a operação, porém produz resíduos radioativos de alto risco.</p>
+                                    <img src="./img/nuclear.jpg" alt="Energia Nuclear" class="img-fonte-tipo border shadow-sm">
+                                </div>
+                            </div>
+
+                            <div class="row mt-auto pt-3 border-top">
+                                <div class="col-md-6 mb-2">
+                                    <h6 class="text-success fw-bold"><i class="bi bi-plus-circle me-1"></i>Vantagens</h6>
+                                    <ul class="small ps-3 text-muted mb-0">
+                                        <li>Alta eficiência energética</li>
+                                        <li>Infraestrutura já consolidada</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6 mb-2">
+                                    <h6 class="text-danger fw-bold"><i class="bi bi-dash-circle me-1"></i>Desvantagens</h6>
+                                    <ul class="small ps-3 text-muted mb-0">
+                                        <li>Altamente poluentes</li>
+                                        <li>Recursos finitos/esgotáveis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. SEÇÃO: COMPARATIVO BRASIL X MUNDO (GRÁFICOS) -->
+        <section id="comparativo" class="mb-5">
+            <h2 class="text-success border-bottom pb-2 fw-bold"><i class="bi bi-globe-americas me-2"></i>3. Panorama Comparativo: Brasil vs. Mundo</h2>
+            <p class="text-muted">Análise da proporção de fontes renováveis e não renováveis no Brasil em relação à média mundial.</p>
+
+            <div class="row g-4 mt-1">
+                
+                <!-- Gráfico 1: Matriz Energética -->
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm text-center p-3 h-100 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-dark mt-2">Matriz Energética (Brasil x Mundo)</h5>
+                        
+                        <div class="my-3 p-3 bg-light rounded border">
+                            <img src="./img/grafico.png" alt="Gráfico Matriz Energética" class="img-fluid d-block mx-auto rounded" style="max-height: 280px; object-fit: contain;">
+                        </div>
+                        
+                        <p class="card-text text-start small text-muted mt-auto">
+                            <strong>Análise do Gráfico:</strong> <em>Comparação do consumo de energia proveniente de fontes renováveis e não renováveis no Brasil e no mundo.</em>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Gráfico 2: Matriz Elétrica -->
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm text-center p-3 h-100 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-dark mt-2">Matriz Elétrica (Brasil x Mundo)</h5>
+                        
+                        <div class="my-3 p-3 bg-light rounded border">
+                            <img src="./img/grafico2.png" alt="Gráfico Matriz Elétrica" class="img-fluid d-block mx-auto rounded" style="max-height: 280px; object-fit: contain;">
+                        </div>
+                        
+                        <p class="card-text text-start small text-muted mt-auto">
+                            <strong>Análise do Gráfico:</strong> <em>Comparação da utilização de fontes renováveis e não renováveis para a geração de energia elétrica no Brasil e no mundo.</em>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. SEÇÃO: FONTES E REFERÊNCIAS -->
+        <section id="fontes" class="mb-5">
+            <h2 class="text-success border-bottom pb-2 fw-bold"><i class="bi bi-link-45deg me-2"></i>4. Fontes e Referências</h2>
+            <div class="card border-0 shadow-sm bg-white">
+                <div class="card-body p-4">
+                    <p class="text-muted mb-4">Os dados, gráficos e definições presentes nesta pesquisa foram consultados e sintetizados a partir das seguintes referências bibliográficas e portais especializados:</p>
+
+                    <div class="row g-4">
+                        
+                        <!-- Coluna 1: Visão Geral e Conceitos -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="p-3 bg-light rounded border h-100">
+                                <h6 class="fw-bold text-success mb-3">
+                                    <i class="bi bi-book-half me-1"></i>Visão Geral e Conceitos
+                                </h6>
+                                <ul class="list-unstyled small mb-0 d-flex flex-column gap-2">
+                                    <li>
+                                        <strong>TODA MATÉRIA.</strong> <em>"Fontes de Energia"</em>.<br>
+                                        <a href="https://www.todamateria.com.br/fontes-de-energia/" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>PORTAL SOLAR.</strong> <em>"O que é Energia Não Renovável"</em>.<br>
+                                        <a href="https://www.portalsolar.com.br/energia-nao-renovavel" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Coluna 2: Fontes Renováveis -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="p-3 bg-light rounded border h-100">
+                                <h6 class="fw-bold text-success mb-3">
+                                    <i class="bi bi-sun-fill me-1"></i>Energias Renováveis
+                                </h6>
+                                <ul class="list-unstyled small mb-0 d-flex flex-column gap-2">
+                                    <li>
+                                        <strong>PORTAL SOLAR.</strong> <em>"O que é Energia Renovável"</em>.<br>
+                                        <a href="https://www.portalsolar.com.br/energia-renovavel" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>PORTAL SOLAR.</strong> <em>"Energia Hidrelétrica"</em>.<br>
+                                        <a href="https://www.portalsolar.com.br/energia-hidreletrica" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>TODA MATÉRIA.</strong> <em>"O que é Biomassa"</em>.<br>
+                                        <a href="https://www.todamateria.com.br/biomassa/" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>ECHO ENERGIA.</strong> <em>"Como Funciona a Energia Eólica"</em>.<br>
+                                        <a href="https://echoenergia.com.br/blog/como-funciona-a-energia-eolica/" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>MITRATECH.</strong> <em>"Como Funciona a Energia Solar Fotovoltaica"</em>.<br>
+                                        <a href="https://mitratech.com.br/como-funciona-energia-solar-fotovoltaica/" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Coluna 3: Fontes Não Renováveis -->
+                        <div class="col-md-12 col-lg-4">
+                            <div class="p-3 bg-light rounded border h-100">
+                                <h6 class="fw-bold text-danger mb-3">
+                                    <i class="bi bi-fuel-pump-fill me-1"></i>Energias Não Renováveis
+                                </h6>
+                                <ul class="list-unstyled small mb-0 d-flex flex-column gap-2">
+                                    <li>
+                                        <strong>BRASIL ESCOLA.</strong> <em>"Petróleo"</em>.<br>
+                                        <a href="https://brasilescola.uol.com.br/geografia/petroleo.htm" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>ESFERA ENERGIA.</strong> <em>"Energia de Carvão Mineral"</em>.<br>
+                                        <a href="https://blog.esferaenergia.com.br/fontes-de-energia/energia-carvao-mineral" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>IDEC.</strong> <em>"Gás Natural como Fonte de Energia"</em>.<br>
+                                        <a href="https://idec.org.br/dicas-e-direitos/gas-natural-como-fonte-de-energia" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <strong>OUTRAS PALAVRAS.</strong> <em>"Por que o Brasil não precisa da Energia Nuclear"</em>.<br>
+                                        <a href="https://outraspalavras.net/crise-brasileira/por-que-o-brasil-nao-precisa-da-energia-nuclear/" target="_blank" class="text-decoration-none fw-semibold">
+                                            <i class="bi bi-box-arrow-up-right me-1"></i>Acessar fonte
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 7. RODAPÉ (FOOTER) -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold">Projeto Acadêmico sobre Matrizes Energéticas</p>
+            <small class="text-white-50">Desenvolvido utilizando Bootstrap 5</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
